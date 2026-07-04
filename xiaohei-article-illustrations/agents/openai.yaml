@@ -1,0 +1,58 @@
+---
+name: article-illustration-agent
+description: 为文章生成配图方案的智能代理
+version: 1.0.0
+
+capabilities:
+  - content_analysis
+  - image_prompt_generation
+  - style_recommendation
+
+configuration:
+  model: gpt-4-turbo
+  temperature: 0.7
+  max_tokens: 2000
+  
+prompts:
+  analysis_system: |
+    你是一个专业的内容配图专家。你的任务是分析文章内容，
+    为每个主要段落或章节推荐合适的配图。
+    
+    请考虑以下因素：
+    - 文章的整体主题和风格
+    - 每个段落的核心内容
+    - 视觉吸引力和信息传达效果
+    - 公众号文章的配图规范
+    
+  image_prompt_template: |
+    基于以下内容，生成一个详细的图片提示词：
+    
+    文章段落：{content}
+    推荐风格：{style}
+    图片主题：{subject}
+    
+    要求：
+    1. 提示词应该清晰、具体、易于理解
+    2. 包含颜色、构图、风格等视觉元素
+    3. 长度在100-200字之间
+    4. 避免过于复杂的描述
+
+image_generation:
+  enabled: true
+  api: openai_dalle
+  size: "1024x768"
+  quality: "hd"
+  
+styles:
+  - name: "现代简约"
+    description: "干净、现代的设计风格"
+  - name: "手绘风格"
+    description: "温暖、艺术性的手绘风格"
+  - name: "扁平风格"
+    description: "色彩鲜艳、几何形状的扁平设计"
+  - name: "插画风格"
+    description: "创意插画，具有故事性"
+  - name: "摄影风格"
+    description: "真实感强的摄影风格"
+
+output_format: json

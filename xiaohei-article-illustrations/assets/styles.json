@@ -1,0 +1,72 @@
+{
+  "illustration_styles": [
+    {
+      "id": "modern_minimal",
+      "name": "现代简约",
+      "description": "干净、现代的设计风格，适合科技和商业主题",
+      "color_palettes": [
+        ["#1E90FF", "#00CED1", "#F0F0F0"],
+        ["#2C3E50", "#E74C3C", "#ECF0F1"]
+      ],
+      "suitable_for": ["科技", "商业", "教育", "生活"]
+    },
+    {
+      "id": "hand_drawn",
+      "name": "手绘风格",
+      "description": "温暖、艺术性的手绘风格，富有个性",
+      "color_palettes": [
+        ["#F4A460", "#DEB887", "#D2691E"],
+        ["#CD5C5C", "#F08080", "#FFB6C1"]
+      ],
+      "suitable_for": ["艺术", "创意", "生活", "故事"]
+    },
+    {
+      "id": "flat_design",
+      "name": "扁平风格",
+      "description": "色彩鲜艳、几何形状的扁平设计",
+      "color_palettes": [
+        ["#FF6B6B", "#4ECDC4", "#45B7D1"],
+        ["#96CEB4", "#FFEAA7", "#DDA15E"]
+      ],
+      "suitable_for": ["教程", "指南", "信息图", "儿童内容"]
+    },
+    {
+      "id": "illustration",
+      "name": "插画风格",
+      "description": "创意插画，具有故事性和表现力",
+      "color_palettes": [
+        ["#A8D8EA", "#AA96DA", "#FCBAD3"],
+        ["#FFFFD2", "#FFF4D6", "#FFE5B4"]
+      ],
+      "suitable_for": ["故事", "创意", "儿童", "娱乐"]
+    },
+    {
+      "id": "photography",
+      "name": "摄影风格",
+      "description": "真实感强的摄影风格或照片级渲染",
+      "color_palettes": [
+        ["#2C2C2C", "#808080", "#D3D3D3"],
+        ["#1A1A1A", "#4A4A4A", "#E8E8E8"]
+      ],
+      "suitable_for": ["商务", "专业", "产品", "人物"]
+    }
+  ],
+  "composition_suggestions": [
+    {
+      "name": "中心焦点",
+      "description": "主体物品或人物位于画面中心"
+    },
+    {
+      "name": "三分法则",
+      "description": "根据三分法则放置主体元素"
+    },
+    {
+      "name": "分割构图",
+      "description": "将画面分为多个区域展示不同内容"
+    },
+    {
+      "name": "层次感",
+      "description": "通过前景、中景、背景创造深度感"
+    }
+  ]
+}
